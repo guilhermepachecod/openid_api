@@ -1,0 +1,21 @@
+# OpenAI Credits Checker
+
+Um script em Python para consultar seus créditos da OpenAI usando a API oficial.
+
+## Requisitos
+- Python 3 instalado
+- requests
+- python-dotenv
+- Chave de API da OpenAI salva no arquivo .env
+
+## Instalação
+pip install requests python-dotenv
+
+## Uso
+1. Crie um arquivo .env na raiz do projeto e adicione sua chave:
+   OPENAI_API_KEY=sua_chave_aqui
+
+2. Execute o script:
+   python creditos.py
+
+O script exibirá o total de créditos recebidos, usados, disponíveis e a data de expiração.
